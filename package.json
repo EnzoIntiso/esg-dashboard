@@ -1,0 +1,22 @@
+{
+  "name": "frontend-exercise-starter",
+  "private": true,
+  "scripts": {
+    "dev": "npm-run-all --parallel dev:frontend dev:api",
+    "dev:frontend": "pnpm --filter @exercise/frontend dev",
+    "dev:api": "pnpm --filter @exercise/mock-api dev",
+    "build": "pnpm --filter @exercise/frontend build",
+    "typecheck": "pnpm --filter @exercise/frontend typecheck",
+    "lint": "pnpm --filter @exercise/frontend lint",
+    "lint:fix": "pnpm --filter @exercise/frontend lint:fix",
+    "test": "pnpm --filter @exercise/frontend test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.2.1",
+    "eslint-plugin-vue": "^10.9.0",
+    "npm-run-all": "^4.1.5",
+    "typescript-eslint": "^8.59.0",
+    "vue-eslint-parser": "^10.4.0"
+  }
+}
